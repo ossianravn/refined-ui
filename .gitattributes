@@ -1,0 +1,2 @@
+# Check out text as LF everywhere, so Windows clones do not receive CRLF under core.autocrlf.
+* text=auto eol=lf

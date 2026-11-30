@@ -1,0 +1,29 @@
+/* Clear Coast by Ossian Ravn (github.com/ossianravn/clear-coast). Static weights; digits are tabular with a dotted zero. */
+@font-face {
+  font-family: "Clear Coast";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("../fonts/clear-coast/ClearCoast-Light.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Clear Coast";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/clear-coast/ClearCoast-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Clear Coast";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/clear-coast/ClearCoast-Medium.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Clear Coast";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/clear-coast/ClearCoast-SemiBold.woff2") format("woff2");
+}

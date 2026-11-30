@@ -1,0 +1,109 @@
+@layer ui-sdk;
+
+@import "tailwindcss";
+@import "@fontsource-variable/hanken-grotesk/wght.css";
+@import "@fontsource-variable/inter-tight/wght.css";
+@import "./clear-coast.css";
+@import "./tokens.css";
+
+@custom-variant dark (&:is(.dark, .dark *));
+
+@theme inline {
+  --font-sans: var(--type-sans);
+
+  --color-background: var(--background);
+  --color-panel: var(--panel);
+  --color-foreground: var(--foreground);
+  --color-foreground-soft: var(--foreground-soft);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-subtle-foreground: var(--subtle-foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-raised: var(--raised);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-text: var(--primary-text);
+  --color-primary-soft: var(--primary-soft);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-fill: var(--fill);
+  --color-fill-strong: var(--fill-strong);
+  --color-line: var(--line);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-positive: var(--positive);
+  --color-negative: var(--negative);
+  --color-inverse: var(--inverse);
+  --color-inverse-foreground: var(--inverse-foreground);
+
+  --shadow-raised: var(--shadow-raised);
+  --shadow-popover: var(--shadow-popover);
+
+  --radius-badge: var(--radius-badge);
+  --radius-control: var(--radius-control);
+  --radius-card: var(--radius-card);
+}
+
+/* Page titles and figures: one size, a light in-between weight. */
+@utility text-title {
+  font-size: var(--type-title);
+  line-height: 1.29;
+  font-weight: var(--weight-title);
+}
+
+/* Money and counts: tabular, slightly tightened. */
+@utility text-figure {
+  font-size: var(--type-figure);
+  line-height: 1.29;
+  font-weight: var(--weight-title);
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+}
+
+@utility text-small {
+  font-size: var(--type-small);
+  line-height: 1.43;
+}
+
+@utility text-caption {
+  font-size: var(--type-caption);
+  line-height: 1.67;
+  letter-spacing: 0.017em;
+}
+
+/* Small group labels in a sidebar or above a list. */
+@utility text-label {
+  font-size: var(--type-caption);
+  line-height: 1.67;
+  letter-spacing: 0.017em;
+  font-weight: var(--weight-strong);
+  color: var(--subtle-foreground);
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  body {
+    font-family: var(--type-sans);
+    font-size: var(--type-text);
+    line-height: 1.6;
+    font-weight: var(--weight-text);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  button,
+  [role="radio"],
+  [role="option"] {
+    cursor: default;
+  }
+}
